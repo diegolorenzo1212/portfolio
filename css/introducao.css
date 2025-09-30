@@ -1,0 +1,54 @@
+.itroducao{
+    max-width: 1200px;
+    margin: 0px auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns:4fr 8fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.itroducao h1{
+    font-size: 4.5rem;
+    line-height: 1.125;
+    margin-bottom: 30px;
+}
+
+.itroducao h1 ::before{
+    content: "";
+    display: block;
+    width: 130px;
+    height: 100px;
+    background: url('../img/detalhe.svg') no-repeat center;
+}
+
+.itroducao p{
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+@media (max-width: 1000px){
+    .itroducao h1{
+        font-size: 3.5rem;
+    }
+}
+@media (max-width: 800px){
+    .itroducao{
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 600px){
+    .itroducao img{
+        width: 100%;
+        height: auto;
+    }
+}
+@media (max-width: 500px){
+    .itroducao img{
+        display: none;
+
+    }
+}
